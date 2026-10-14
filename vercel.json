@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "tar -xzf freebeat-sites-deploy.tar.gz",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
+    }
+  ]
+}
