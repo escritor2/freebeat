@@ -2,7 +2,7 @@
   "version": 2,
   "framework": null,
   "installCommand": "",
-  "buildCommand": "tar -xzf freebeat-sites-deploy.tar.gz",
+  "buildCommand": "node scripts/build-static.cjs",
   "outputDirectory": "dist",
   "headers": [
     {
