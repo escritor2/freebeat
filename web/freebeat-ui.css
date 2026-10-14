@@ -53,3 +53,8 @@ body:not(.fb-auth) .fb-pwa{bottom:88px!important;right:12px!important}
 }
 
 .fb-nav-item>div:last-child{color:#8e9a93!important}.fb-nav-active>div:last-child{color:#efb783!important}
+
+.fb-nav-active svg,.fb-nav-active svg *{stroke:#efb783!important}
+.fb-screen:has(.fb-nav-active[aria-label="Ajustes"]) .fb-library-intro{display:none!important}
+@media(min-width:1000px){.fb-nav-brand{flex-direction:column!important;align-items:flex-start!important}.fb-nav-brand svg{flex:none!important;display:block!important;min-height:38px!important}.fb-nav-brand small{white-space:nowrap!important}}
+@media(max-width:740px){.fb-library-intro{margin:18px 0 16px!important}.fb-library-intro h1{font-size:27px}.fb-app-header{padding-top:16px!important}.fb-search{margin-bottom:7px!important}}
