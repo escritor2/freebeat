@@ -1,21 +1,15 @@
-# FreeBeat PWA
+# FreeBeat — prévia V2
 
-Aplicativo publicado: https://freebeat-pi.vercel.app/
+PWA: https://freebeat-pi.vercel.app/
 
-## Conteúdo deste repositório
+Este repositório privado publica a compilação em `freebeat-sites-deploy.tar.gz` na Vercel. O pacote já inclui o visual e o service worker; o build da Vercel apenas extrai `dist`.
 
-Este é o repositório privado de publicação. Ele contém o pacote web compilado `freebeat-sites-deploy.tar.gz` e a configuração `vercel.json`. O código-fonte completo permanece na pasta `FreeBeat-PWA` da Área de Trabalho e ainda precisa ser sincronizado para este repositório: a ferramenta de comandos locais ficou indisponível durante a publicação.
+`freebeat-v2-source.tar.gz` contém o código completo correspondente, incluindo dependências declaradas, lockfile, testes e regras Firestore. Não contém node_modules, arquivos de ambiente ou chaves privadas. Para reconstruir, extraia numa pasta, preencha as configurações públicas de `.env.example`, execute `pnpm install --frozen-lockfile` e `pnpm build`.
 
-## Publicação na Vercel
+A prévia V2 conecta Firebase Authentication e Firestore no projeto `freebeat-gabes-v2`. A configuração web do Firebase é pública por definição; a proteção é feita por Authentication e regras Firestore. Nunca inclua credenciais de conta de serviço no cliente.
 
-O projeto Vercel `freebeat` está conectado à branch `main`. A configuração extrai o pacote com `tar -xzf freebeat-sites-deploy.tar.gz` e publica a pasta `dist`, sem instalar dependências ou recompilar. Novos commits acionam a integração da Vercel. Para atualizar o aplicativo, exporte uma nova versão a partir do código-fonte e substitua o pacote compilado.
+Inclui início pessoal, cápsulas locais, planejamento de downloads para viagem e comunidade inicial com recomendações, comentários e curtidas. Cadastro online exige internet; a participação na comunidade exige confirmação do e-mail. Perfis antigos eram locais: não há migração automática de senha. Favoritos e playlists de contas online ficam separados localmente; sincronização completa entre aparelhos ainda está em desenvolvimento. Downloads continuam no dispositivo.
 
-## Instalar no celular
+Dez testes passaram na compilação, incluindo áudio offline, rollback, persistência, orçamento de viagem e separação de favoritos por conta. A API rejeitou acesso ao banco sem autenticação (403). Cadastro com e-mail real, confirmação e interação entre duas contas ainda exigem validação funcional. Regras foram publicadas pelo proprietário no Firebase.
 
-Abra o site no Chrome do Android e use Instalar aplicativo ou Adicionar à tela inicial. No iPhone, use Safari e Compartilhar → Adicionar à Tela de Início. Aguarde a preparação offline e baixe as músicas desejadas antes de ficar sem internet.
-
-O cadastro principal é local no navegador. As contas e downloads do endereço anterior não são transferidos automaticamente para este domínio. Fontes remotas precisam permitir acesso CORS. Limpar os dados do site apaga os dados locais.
-
-## Verificação
-
-A compilação passou em seis testes locais no Chrome, incluindo persistência, áudio offline, rollback e favoritos após recarregar. A página inicial foi aberta no endereço da Vercel. Instalação e reprodução com tela bloqueada ainda exigem teste em celular físico.
+Os arquivos antigos em `web` e `scripts/build-static.cjs` são preservados como histórico e não são mais usados pelo build atual.
