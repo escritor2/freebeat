@@ -1,13 +1,37 @@
-# FreeBeat V3 — Órbitas
+# FreeBeat 4 — Entre frequências
 
-Implementado: navegação com cinco destinos, identidade lima/violeta, descoberta temporizada e metadados ocultos, seleções por regras e escutas recentes, constelações por gênero, pontes editoriais, passaporte por inícios de reprodução, comparação de gravações por título, revisão não destrutiva de duplicatas, salas por código com fila votável, sincronização manual por estado do anfitrião, cápsulas futuras e bilhetes para até oito contas, contribuições individuais, afinidades opcionais, comentários por instante, backup manual privado e temas locais.
+PWA de música para celular e desktop, em Expo SDK 57, React 19.2.3 e React Native Web. Site existente: https://freebeat-pi.vercel.app/. Autenticação e comunidade usam o Firebase `freebeat-gabes-v2`. A compilação local não significa que a versão já foi publicada. Consulte V4-STATUS.md para o estado efetivo.
 
-Validação: TypeScript; 20 testes de áudio e lógica; 3 testes de regras no emulador oficial Firestore; 1 teste da interface mobile com autenticação e dados simulados. Capturas em tests/v3-home-mobile.png e tests/v3-discover-mobile.png.
+## Comunidade
 
-Limites: salas consultam estado a cada 10s quando visíveis e sincronizam áudio por ação explícita; não há sincronização contínua de precisão. Pontes e gravações usam metadados, sem análise de áudio/BPM. Passaporte conta inícios, não escuta completa. Backup é manual e não transfere áudio nem URLs privadas. Os recursos sociais precisam de internet. Equalizador DSP, sets com transições editáveis e sincronização automática de toda a biblioteca permanecem pendentes; não são anunciados como implementados. A visão V3 completa não deve ser considerada encerrada por esta entrega.
+Perfis musicais opcionais com foto tratada no aparelho, bio, frequência e cinco músicas; contas privadas, solicitações de seguidores e preferências por atividade. Feed Seguindo cronológico, descoberta pública, histórias, respostas com música e instante, duelos, sequências, encontros com presença e calendário, menções e lista privada Quero ouvir. Ocultar, silenciar, amigos próximos e bloquear têm controles separados e reversíveis.
 
-Regras novas autorizadas pelo proprietário nesta conversa. Nenhum dado real foi apagado pelos testes; testes usam demo-freebeat-v3 local.
+Conversas dependem de aceitação do destinatário. Salvar músicas da conversa exige autorização das duas pessoas. Órbitas públicas/privadas têm convites, moderação, remoção e permissão de retorno, playlists colaborativas e clubes de escuta. O mural pessoal depende de aprovação. Presentes públicos são escolhidos pelo autor; cápsulas privadas anteriores continuam privadas.
 
-Publicação confirmada em 15/10/2026: commit 8271fd3995fa2e60561e6588d89754391ec4d55c, Vercel Ready em freebeat-pi.vercel.app, bundle index-fc17a2eb35b608a73b51b61bcb1614d3.js. Interface principal e descoberta verificadas com a sessão gabes preservada; consulta de salas concluída sem mensagem de erro. Regras Firebase publicadas após autorização. Criação e isolamento entre participantes foram validados no emulador, não por novas contas reais em produção.
+Denúncias incluem apenas o conteúdo que a pessoa escolhe enviar para revisão. Moderadores autorizados podem revisar denúncias e suspender interações sociais; esse papel não permite consultar bibliotecas privadas ou conversas completas. O aplicativo não concede papéis de moderação a si próprio.
 
-Correção de atualização mobile: worker ativa o roteamento novo após concluir o cache, sem forçar recarga das janelas abertas; página atualizar.html verifica e reinicia por ação do usuário. Teste de migração com janela antiga aberta preservou localStorage e áudio IndexedDB; seis testes PWA passaram novamente.
+## Música e aparelhos
+
+Percursos por intenção e familiaridade usam metadados das fontes, sem análise de humor ou BPM. O mapa privado conta inícios de reprodução, com opção de desativar/apagar o histórico. Sets locais permitem ordenar faixas, anotar e escolher sobreposições, restaurando as preferências ao terminar.
+
+O player usa HTMLAudio e Media Session. Crossfade sobrepõe dois elementos e encerra o anterior ao pausar ou trocar manualmente. No iOS usa transição direta porque o volume do elemento é controlado pelo sistema. Equalizador de seis bandas, presets, pré-amplificação e compressor são opcionais e dependem de Web Audio/CORS. O processamento prepara arquivos de até 32 MB, com prazo de 15 segundos; fontes incompatíveis continuam pela reprodução normal. O nivelador não mede LUFS.
+
+Salas comportam oito contas confirmadas. O anfitrião pode transmitir faixa e posição automaticamente, realizar primeira escuta com título oculto, revelar, transferir o papel, remover e permitir retorno. Convites têm link e QR gerado localmente. Participantes acompanham com consultas a cada cinco segundos enquanto a tela está visível; relógios, rede e suspensão do navegador limitam a precisão. Cada pessoa usa sua própria fonte de áudio.
+
+Downloads ficam no IndexedDB, com limite de 64 MB por faixa e orçamento adicional escolhido. A verificação compara existência/tamanho dos arquivos e registros. Sincronização automática opcional envia apenas referências de favoritas e playlists, com remoções e mesclagem entre aparelhos; não envia áudio, histórico ou URLs privadas. Sets, arquivos e gravações permanecem locais.
+
+## Instalar e atualizar
+
+No Chrome Android, abra o site e use Instalar/Adicionar à tela inicial. No iPhone, use Safari → Compartilhar → Adicionar à Tela de Início. Espere a preparação da interface e baixe as músicas antes de ficar offline. Instalar não baixa o catálogo inteiro. Reprodução em segundo plano e armazenamento dependem do sistema.
+
+A atualização preserva sessão, biblioteca e downloads. A opção nas configurações abre `/atualizar.html`, recuperando versões presas em cache sem limpar dados pessoais. Não é necessário desinstalar. Limpar dados do site apaga o armazenamento local.
+
+Contas online do Firebase continuam válidas entre atualizações. Perfis locais antigos não são convertidos silenciosamente em contas online. Publicações antigas permanecem em Comunidade anterior. Nenhuma migração publica histórico ou conteúdo privado.
+
+## Desenvolvimento e publicação
+
+Requer Node.js 22.13 ou superior. Instale dependências conforme `pnpm-lock.yaml`, execute `pnpm typecheck` e `pnpm build`. `dist` é estática e pode ser servida por `node scripts/serve.cjs`. Configurações públicas Firebase ficam em `.env.local`, conforme `.env.example`; nunca coloque uma chave administrativa no cliente.
+
+Permissões em `firestore.rules`; índices em `firestore.indexes.json`. Testes usam emulador oficial e contas fictícias, sem alterar usuários reais. Configure `FREEBEAT_RULES_PORT` com a porta local. Interface usa Chrome via Playwright. V4-STATUS.md registra aceite e publicação.
+
+Spark tem cotas. Consultas paginadas, recursos sob demanda, mensagens/feed atualizados por ação e salas sem consultas ocultas. Não há promessa de capacidade ilimitada, push em segundo plano, sincronização de precisão ou download garantido de fontes que recusam CORS.
