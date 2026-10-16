@@ -8,5 +8,6 @@ Limites: salas consultam estado a cada 10s quando visíveis e sincronizam áudio
 
 Regras novas autorizadas pelo proprietário nesta conversa. Nenhum dado real foi apagado pelos testes; testes usam demo-freebeat-v3 local.
 
-Site: https://freebeat-pi.vercel.app/
-Pacote dist: freebeat-sites-deploy.tar.gz. Código completo: freebeat-v2-source.tar.gz (nome mantido por compatibilidade). Sem arquivos de ambiente, node_modules ou ferramentas locais de teste.
+Publicação confirmada em 15/10/2026: commit 8271fd3995fa2e60561e6588d89754391ec4d55c, Vercel Ready em freebeat-pi.vercel.app, bundle index-fc17a2eb35b608a73b51b61bcb1614d3.js. Interface principal e descoberta verificadas com a sessão gabes preservada; consulta de salas concluída sem mensagem de erro. Regras Firebase publicadas após autorização. Criação e isolamento entre participantes foram validados no emulador, não por novas contas reais em produção.
+
+Correção de atualização mobile: worker ativa o roteamento novo após concluir o cache, sem forçar recarga das janelas abertas; página atualizar.html verifica e reinicia por ação do usuário. Teste de migração com janela antiga aberta preservou localStorage e áudio IndexedDB; seis testes PWA passaram novamente.
