@@ -26,7 +26,7 @@ No Chrome Android, abra o site e use Instalar/Adicionar à tela inicial. No iPho
 
 A atualização preserva sessão, biblioteca e downloads. A opção nas configurações abre `/atualizar.html`, recuperando versões presas em cache sem limpar dados pessoais. Não é necessário desinstalar. Limpar dados do site apaga o armazenamento local.
 
-Contas online do Firebase continuam válidas entre atualizações. Perfis locais antigos não são convertidos silenciosamente em contas online. Publicações antigas permanecem em Comunidade anterior. Nenhuma migração publica histórico ou conteúdo privado.
+Contas online do Firebase continuam válidas entre atualizações. Perfis locais antigos não são convertidos silenciosamente em contas online. Publicações antigas e novas aparecem na mesma comunidade, preservando curtidas e comentários. Nenhuma migração publica histórico ou conteúdo privado.
 
 ## Desenvolvimento e publicação
 
