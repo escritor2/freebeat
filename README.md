@@ -1,4 +1,12 @@
-# FreeBeat 4 — Entre frequências
+# FreeBeat 5 — Seu acervo, sua frequência
+
+## Publicação 5.0.0
+
+Visual V5, coleções pessoais com pastas/etiquetas, cópia de referências da comunidade, preparação offline com orçamento e player acessível. Biblioteca organizada permanece neste navegador e por conta; downloads de áudio usam o armazenamento compartilhado existente do navegador.
+
+Esta publicação usa `EXPO_PUBLIC_FREEBEAT_V5_EXPERIENCE=true` e `EXPO_PUBLIC_FREEBEAT_V5_MESSAGING=false`. A comunidade e as permissões V4 são preservadas. Grupos V5, espaços/propostas e respostas/edições/reações privadas V5 permanecem desativados porque suas regras candidatas ainda não foram publicadas. Não é a ativação integral de todos os recursos sociais desenvolvidos.
+
+Nenhum deploy Firebase faz parte da publicação web. Consulte V5-REVIEW.md para testes e limitações, e V5-STATUS.md para histórico. Novas compilações precisam das configurações públicas Firebase locais; `.env.local` e ferramentas locais não pertencem ao pacote de código.
 
 PWA de música para celular e desktop, em Expo SDK 57, React 19.2.3 e React Native Web. Site existente: https://freebeat-pi.vercel.app/. Autenticação e comunidade usam o Firebase `freebeat-gabes-v2`. A compilação local não significa que a versão já foi publicada. Consulte V4-STATUS.md para o estado efetivo.
 
