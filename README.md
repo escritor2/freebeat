@@ -47,3 +47,7 @@ Spark tem cotas. Consultas paginadas, recursos sob demanda, mensagens/feed atual
 ## Correção 5.0.1
 
 Restauração tolera perfil local inválido e trata falhas sem encerrar a sessão. Abertura apresenta progresso e recuperação quando o JavaScript falha ou a restauração demora. Sessões e dados pessoais não são apagados. Validado localmente em Chrome desktop e emulação Pixel 7; confirmação no Android físico continua pendente. Detalhes em V5-STATUS.md.
+
+## Correção 5.0.2
+
+Corrige a tela preta reproduzida em Android físico com “sacudir para pular” habilitado: o caminho web dos gestos passa a usar a API de movimento do navegador, tolerando sensores indisponíveis. Preferências existentes são preservadas. Uma proteção React apresenta recuperação se outro componente falhar durante a abertura. A disponibilidade dos gestos continua sujeita às permissões e APIs do navegador.
