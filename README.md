@@ -43,3 +43,7 @@ Requer Node.js 22.13 ou superior. Instale dependências conforme `pnpm-lock.yaml
 Permissões em `firestore.rules`; índices em `firestore.indexes.json`. Testes usam emulador oficial e contas fictícias, sem alterar usuários reais. Configure `FREEBEAT_RULES_PORT` com a porta local. Interface usa Chrome via Playwright. V4-STATUS.md registra aceite e publicação.
 
 Spark tem cotas. Consultas paginadas, recursos sob demanda, mensagens/feed atualizados por ação e salas sem consultas ocultas. Não há promessa de capacidade ilimitada, push em segundo plano, sincronização de precisão ou download garantido de fontes que recusam CORS.
+
+## Correção 5.0.1
+
+Restauração tolera perfil local inválido e trata falhas sem encerrar a sessão. Abertura apresenta progresso e recuperação quando o JavaScript falha ou a restauração demora. Sessões e dados pessoais não são apagados. Validado localmente em Chrome desktop e emulação Pixel 7; confirmação no Android físico continua pendente. Detalhes em V5-STATUS.md.
