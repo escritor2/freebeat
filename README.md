@@ -51,3 +51,7 @@ Restauração tolera perfil local inválido e trata falhas sem encerrar a sessã
 ## Correção 5.0.2
 
 Corrige a tela preta reproduzida em Android físico com “sacudir para pular” habilitado: o caminho web dos gestos passa a usar a API de movimento do navegador, tolerando sensores indisponíveis. Preferências existentes são preservadas. Uma proteção React apresenta recuperação se outro componente falhar durante a abertura. A disponibilidade dos gestos continua sujeita às permissões e APIs do navegador.
+
+## Correção 5.0.3
+
+Downloads do catálogo deixam de reutilizar respostas de reprodução guardadas sem cabeçalhos CORS. Endereços de arquivos com # e % são corrigidos preservando os identificadores de músicas já salvas. Sessões, biblioteca e downloads existentes permanecem. Confirmados downloads integrais de 5 ESTRELAS, AI QUE LOUCURA e ADRENALINA (Kaleb) em Chrome temporário. A disponibilidade de cada arquivo depende da fonte; arquivos ausentes retornam mensagem de HTTP 404. Firebase e flags sociais preservados. Validação e limites em V5-STATUS.md.
