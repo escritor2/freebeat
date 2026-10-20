@@ -1,6 +1,10 @@
-# FreeBeat 5 — Seu acervo, sua frequência
+# FreeBeat 5.1 — Sua dimensão sonora
 
-## Publicação 5.0.0
+## Publicação atual: 5.1.0 — identidade cósmica
+
+Novo visual em obsidiana, dourado e turquesa: home, navegação, biblioteca, comunidade, player, login e componentes compartilhados. Arte original incluída no aplicativo e no shell offline. Contagens pessoais, sessões, coleções e arquivos existentes são preservados. A correção de downloads/CORS da versão 5.0.3 permanece ativa. Flags: experiência true, messaging false; Firebase sem alterações.
+
+## Histórico: publicação 5.0.0
 
 Visual V5, coleções pessoais com pastas/etiquetas, cópia de referências da comunidade, preparação offline com orçamento e player acessível. Biblioteca organizada permanece neste navegador e por conta; downloads de áudio usam o armazenamento compartilhado existente do navegador.
 
