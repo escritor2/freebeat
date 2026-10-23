@@ -1,6 +1,19 @@
-# FreeBeat 5.1 — Sua dimensão sonora
+# FreeBeat 5.2 — Suas músicas, suas fontes
 
-## Publicação atual: 5.1.0 — identidade cósmica
+## Publicação 5.2.0 — transição de fontes
+
+Cloudflare e os demais catálogos embutidos ficam desativados por política, inclusive em instalações antigas. A biblioteca usa repositórios Git personalizados em JSON e arquivos escolhidos pelo usuário. Extensões JavaScript remotas não são executadas. Favoritos, playlists e downloads são preservados; faixas antigas sem cópia local deixam de tocar pela nuvem.
+
+A página /diretrizes.html e o aviso no início explicam a mudança. Em Você, o usuário pode importar arquivos, adicionar o link GitHub com playlist.json na raiz ou um link raw JSON do GitHub/GitLab, e exportar individualmente os áudios salvos no navegador. Não é um clone Git completo. Áudio local continua compartilhado entre contas no mesmo perfil de navegador.
+
+Contas usam Firebase Authentication; fallback de senha local foi retirado e verificadores antigos são removidos do armazenamento local sem apagar a biblioteca. Histórico fica desativado até escolha explícita. Isso não constitui auditoria completa de segurança ou conformidade jurídica integral.
+
+Flags de publicação: experiência V5 true; messaging false. Nenhuma regra ou índice Firebase é publicado nesta rodada. O servidor de origem Cloudflare não foi desligado. Consulte V5.2-STATUS.txt e PLANO-TRANSICAO-5.2.txt para validação e etapas futuras. O comunicado por e-mail é um rascunho, sem disparo.
+
+## Histórico 5.1
+
+
+## Histórico: 5.1.0 — identidade cósmica
 
 Novo visual em obsidiana, dourado e turquesa: home, navegação, biblioteca, comunidade, player, login e componentes compartilhados. Arte original incluída no aplicativo e no shell offline. Contagens pessoais, sessões, coleções e arquivos existentes são preservados. A correção de downloads/CORS da versão 5.0.3 permanece ativa. Flags: experiência true, messaging false; Firebase sem alterações.
 
