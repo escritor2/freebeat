@@ -73,8 +73,7 @@ Corrige a tela preta reproduzida em Android físico com “sacudir para pular”
 
 Downloads do catálogo deixam de reutilizar respostas de reprodução guardadas sem cabeçalhos CORS. Endereços de arquivos com # e % são corrigidos preservando os identificadores de músicas já salvas. Sessões, biblioteca e downloads existentes permanecem. Confirmados downloads integrais de 5 ESTRELAS, AI QUE LOUCURA e ADRENALINA (Kaleb) em Chrome temporário. A disponibilidade de cada arquivo depende da fonte; arquivos ausentes retornam mensagem de HTTP 404. Firebase e flags sociais preservados. Validação e limites em V5-STATUS.md.
 
-## Correções 5.2.1
 
-Login e cadastro voltam a rolar em telas pequenas. Todos inclui todos os repositórios e arquivos importados, independentemente das preferências de gênero. Catálogos são validados antes de salvar e informar sucesso; erro HTTP, JSON inválido e listas vazias geram mensagens claras. Links GitHub com .git e /tree/ são aceitos.
+## Acervo reservado 5.3.0
 
-Validação: TypeScript, 12 testes de fontes, rolagem móvel de login/cadastro e importação do catálogo Eloisa com 57 faixas visíveis mesmo com preferências de gênero.
+Configurações avançadas oferece ativação por senha compartilhada, desativada por padrão e sem reaproveitar fontes antigas. Catálogo e áudio exigem autorização do servidor. Leia ACERVO-RESERVADO.md para configurar a origem privada, a senha e os segredos antes de liberar. Sem configuração, o recurso permanece bloqueado.
