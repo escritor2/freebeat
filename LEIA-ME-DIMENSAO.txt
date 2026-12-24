@@ -1,0 +1,4 @@
+FreeBeat 6.0.2 Dimensão Sonora — player
+Teste: node scripts/build-static.cjs && python3 -m http.server 4186 -d dist
+Abrir http://localhost:4186
+Correção: disco/capa menor (208px desktop, 196px celular) centrado dentro da esfera de fios (500px/420px, opacidade .95), órbitas visíveis ao redor, selo de gênero abaixo da esfera, controles intactos. Sem commit.
