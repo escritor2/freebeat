@@ -1,3 +1,5 @@
-FreeBeat 5.7.0 - Fenda (assinatura transcendental) sobre a grande mudanca, sem commit.
-Testar: node scripts/build-static.cjs && python3 -m http.server 4180 -d dist -> http://localhost:4180
-Energia da fenda: estimada por estado/genero da faixa, nao BPM exato analisado.
+FreeBeat 5.9.0 - Fenda viva, sem commit.
+Testar: node scripts/build-static.cjs && python3 -m http.server 4183 -d dist -> http://localhost:4183
+Novo: luz reagindo ao som real (grave abre, agudo treme) quando os efeitos de audio estao ligados e a fonte permite (blob/CORS); sem isso, fallback estimado por energia/genero, declarado na tela de Configuracoes. A reproducao nunca e reroteada, entao CORS nao silencia nada.
+Temperatura da luz pela capa (amostra de cor comprimida p/ faixa perolada; sem CORS, pelo titulo). Assinatura de luz por usuario derivada do nome em avatar, posts e salas. Profundidade ao inclinar e vibracao curta no toque, desligaveis em Voce > Configuracoes > Fenda viva (iOS pede permissao no interruptor).
+Leve: sem blur, sem loop por frame na tela (niveis a cada 90ms so no elemento da fenda); modo leve e reduced-motion preservados.
