@@ -1,9 +1,9 @@
-FreeBeat 6.1.0 Dimensão Sonora — auditoria completa, navegação nativa única
+FreeBeat 6.1.1 Dimensão Sonora — auditoria completa, navegação nativa única e overlays
 Sem remendo: removida a barra mobile duplicada injetada por JS e a geometria
 concorrente das camadas CSS antigas. A navegação é uma só, no componente:
 lateral no desktop, horizontal embaixo no celular pelo fluxo da tela.
 Miniplayer posicionado na origem, acima do menu. Aviso PWA compacto no topo
-e some sozinho. Todas as camadas versionadas (?v=6.1.0) e cache por versão.
-Auditado logado (simulado) em Entrar, Início, Descobrir, Biblioteca,
+e some sozinho. Todas as camadas versionadas (?v=6.1.1) e cache por versão.
+Escala única de overlays: modais acima da navegação, startup só por timeout/erro de abertura, menu da Biblioteca abre para cima no fim da lista. Auditado logado (simulado) em Entrar, Início, Descobrir, Biblioteca,
 Comunidade, Você, miniplayer e player, mobile 390x844 e desktop 1500x900:
 menu, miniplayer e conteúdo sem sobreposição e sem scroll horizontal.
