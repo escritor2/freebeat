@@ -1,4 +1,4 @@
-FreeBeat 6.0.2 Dimensão Sonora — player
-Teste: node scripts/build-static.cjs && python3 -m http.server 4186 -d dist
-Abrir http://localhost:4186
-Correção: disco/capa menor (208px desktop, 196px celular) centrado dentro da esfera de fios (500px/420px, opacidade .95), órbitas visíveis ao redor, selo de gênero abaixo da esfera, controles intactos. Sem commit.
+FreeBeat 6.0.3 Dimensão Sonora — navegação mobile
+Teste: node scripts/build-static.cjs && python3 -m http.server 4187 -d dist
+Abrir http://localhost:4187
+Correção: menu inferior no celular (Início, Descobrir, Biblioteca, Comunidade, Você) sempre visível logado, altura 64px + safe-area, z-index alto e reforço inline; miniplayer acima da barra; conteúdo com respiro inferior; desktop segue com navegação lateral.
