@@ -1,14 +1,14 @@
 {
-  "version": "6.0.4",
+  "version": "6.0.5",
   "flags": {
     "experience": true,
     "messaging": false
   },
   "bundle": "/_expo/static/js/web/index-5c04b7bb3a3c3099c635b4a672dba964.js",
-  "serviceWorker": "3f0a7a5d68359826",
+  "serviceWorker": "2628bac66b409c68",
   "artifacts": {
-    "freebeat-sites-deploy.tar.gz": "b18022ab7ee288e3951cf3f172d7da97d40c16f55a6fb8058f4369edb92cd474",
-    "freebeat-v2-source.tar.gz": "58f3ff93258dd7be67d78bf42ebfbb14310135a6c483e08d75aff4ecb3141da7"
+    "freebeat-sites-deploy.tar.gz": "8531e5714b38b31ec5b44586303ddc3f14ea5d272edb7707bcbea239e4fb1b23",
+    "freebeat-v2-source.tar.gz": "f0b3f0e2aeaccb07370283c9eaf6480ded51426f41642c3e3a4409d550a39685"
   },
   "files": {
     "_expo/static/js/web/CloudCapsulesView-1ce7bf8c05c6b29e4830d4fa57e6b90b.js": "c65dba93a4561a84174926d878fb44e491c8b40d5f71090afc53cc5ce4ebd521",
@@ -34,8 +34,8 @@
     "freebeat-biblioteca.css": "027d0af53c2b48b2edf238a3cdd22a67e390d271aa44facf3e31154da41bd99e",
     "freebeat-cosmic.css": "66acea24f6f00333b98fd2b5d3e943e5bf3069433f883f5bfc2fa6a22a0dcf82",
     "freebeat-descobrir.css": "eeb00c2bf6c83b319cc908403ca4b1a69f754c4773c67cd24f3a77ae991db683",
-    "freebeat-dimensao.css": "4f5b29376343ce9dcd8c67c23ae0b96c17261bf1c19af5787ca85601c96a3254",
-    "freebeat-dimensao.js": "369105f393ece3b564e55ae6ba6f7e69a5afb39557e442bc5b57f1dae9ec8e10",
+    "freebeat-dimensao.css": "d6c4caf03c9898805d14ddbf04377f0e4d0d9299ea8490403edfaa8f53844e25",
+    "freebeat-dimensao.js": "6d5b70a0ade9ed37b8b3f7c69690b7889102196c5bda0ac81e5b84e523e6caad",
     "freebeat-editorial.css": "0ce97fe10b1d436aa7c3f265fa3b21c81e3ab0760cc10f44093bb5ca724cef14",
     "freebeat-fenda.css": "8ed8a6b79bc40d442688575abeb0a1916bcb6626c7a244d2a1d5a184b4fae919",
     "freebeat-fenda.js": "34439c941782464aa9a54f8c2f2638fd47a74f9c6cda6322009c4cebebac48d2",
@@ -51,11 +51,11 @@
     "freebeat-voce.css": "b4eaf72097171c6499b70c4c964c5351ccbe71ff2c50e30cadf5e61d4b462bc9",
     "icon-192.png": "8aaba7761f26c2d8e2599252107bcac7b9e026357585ec24d81678a731a08fb1",
     "icon-512.png": "17273952f77c51e93b1a5a9753e690d43cef0ac0a061c0d4fa7eba33e2199580",
-    "index.html": "5b423887b815793f3d1b33246823f36980b64b46ddd545f2f85d38b217446cfd",
+    "index.html": "c22df4fe3b7882215a86b19298f800266d5dc9af463fa9c89ee2b83dc5a3b9a3",
     "manifest.webmanifest": "9fe9a70d91d1f610cfb1ee223d662a437dc24398972ee9fb48653303f5e7bc56",
     "metadata.json": "aa5f19cc84d41c0f8c70ececb2bc82e863227ea1e121632aca879eb616056991",
     "playlist-exemplo.json": "4fb25570db32e5fd4e517d222330d2751d7a9aea500f35e1964de8ee9987bd98",
-    "sw.js": "eb8b0ff06183a1d5af3ebd9f998a5935eb073ab08b8c15a9985c41532ea6c784"
+    "sw.js": "d419b4351b656c2ecb5ce4fdef7c199c7909b32ccdcf3aade8f544de64bb3af8"
   },
   "serverFiles": {
     "api/archive.js": "94ef976bd6067ca0a38708becbd67f94c53da76c5006da46312b784e70558d7c",
