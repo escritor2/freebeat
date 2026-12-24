@@ -9,8 +9,10 @@ const hash = file => crypto.createHash('sha256').update(fs.readFileSync(file)).d
 for (const name of Object.keys(manifest.artifacts)) {
   const b64 = name + '.b64';
   const ok = fs.existsSync(name) && hash(name) === manifest.artifacts[name];
-  if (!ok && fs.existsSync(b64)) {
-    fs.writeFileSync(name, Buffer.from(fs.readFileSync(b64, 'utf8').replace(/\s+/g, ''), 'base64'));
+  const parts = [b64 + '.part1', b64 + '.part2'].filter(f => fs.existsSync(f));
+  if (!ok && (fs.existsSync(b64) || parts.length)) {
+    const text = fs.existsSync(b64) ? fs.readFileSync(b64, 'utf8') : parts.map(f => fs.readFileSync(f, 'utf8')).join('');
+    fs.writeFileSync(name, Buffer.from(text.replace(/\s+/g, ''), 'base64'));
     console.log('Regenerado ' + name + ' a partir de ' + b64 + '.');
   }
 }
