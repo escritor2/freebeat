@@ -1,4 +1,9 @@
-FreeBeat 6.0.3 Dimensão Sonora — navegação mobile
-Teste: node scripts/build-static.cjs && python3 -m http.server 4187 -d dist
-Abrir http://localhost:4187
-Correção: menu inferior no celular (Início, Descobrir, Biblioteca, Comunidade, Você) sempre visível logado, altura 64px + safe-area, z-index alto e reforço inline; miniplayer acima da barra; conteúdo com respiro inferior; desktop segue com navegação lateral.
+FreeBeat 6.0.4 Dimensão Sonora — menu mobile persistente
+Teste: node scripts/build-static.cjs && python3 -m http.server 4188 -d dist
+Abrir http://localhost:4188
+Correção: o menu inferior aparecia brevemente ao atualizar e sumia no celular.
+Causa: o nome do cache do PWA era derivado só dos arquivos ui antigos (inalterados),
+o sw.js ficava idêntico entre versões e o aparelho servia CSS/JS velhos da Dimensão.
+Agora o cache muda a cada versão, as camadas visuais são versionadas (?v=) com
+network-first no service worker, e a barra mobile é própria no body (fora da
+árvore do React), espelhando a navegação original.
