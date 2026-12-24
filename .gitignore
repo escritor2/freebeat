@@ -1,2 +1,14 @@
+# Build e dependências
 dist/
+node_modules/
+.expo/
+coverage/
+
+# Ambiente e segredos locais
+.env
+.env.*
+!.env.example
+
+# Logs e sistema
 *.log
+.DS_Store

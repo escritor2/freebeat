@@ -1,3 +1,40 @@
+# FreeBeat
+
+**Aplicativo:** https://freebeat-pi.vercel.app/
+
+PWA de música pessoal: você traz suas próprias músicas (arquivos importados ou fontes conectadas), organiza biblioteca e playlists, baixa para ouvir offline e compartilha o que ouve na Comunidade. O visual atual é a **Fenda** — um monolito escuro com uma fenda de luz que reage à música.
+
+> Músicas de artistas só entram no acervo público com licença verificável ou autorização do artista, sempre com crédito.
+
+## Estado atual
+
+- Versão **5.9.0** (Fenda viva): luz reagindo ao som, temperatura pela capa, assinatura de luz por usuário, profundidade ao inclinar e vibração no toque.
+- Início com primeiro play usando faixas livres verificadas com crédito, Biblioteca/Playlists/Busca, Player completo, Descobrir por clima, Comunidade como rede social musical e área Você organizada.
+- Entrar/Cadastro são as telas iniciais; telas internas só aparecem depois do login.
+
+## Como gerar e testar localmente
+
+Este repositório de publicação não tem `package.json` na raiz. O build é estático:
+
+```bash
+node scripts/build-static.cjs
+python3 -m http.server 4173 -d dist
+```
+
+Depois abra `http://localhost:4173`. Não limpe os dados do site para forçar atualização: isso pode apagar downloads e biblioteca local do navegador.
+
+## Estrutura
+
+- `freebeat-v2-source.tar.gz` — código-fonte completo do app (Expo/React Native Web).
+- `freebeat-sites-deploy.tar.gz` — pacote de deploy verificado pelo build.
+- `scripts/build-static.cjs` — gera `dist/` e confere o manifesto de release.
+- `web/` — camada visual aplicada ao PWA publicado.
+- `api/`, `server/`, `worker/` — partes de servidor/origem do acervo reservado.
+
+---
+
+## Histórico detalhado das versões anteriores
+
 # FreeBeat 5.2 — Suas músicas, suas fontes
 
 ## Publicação 5.2.0 — transição de fontes
