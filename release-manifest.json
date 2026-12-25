@@ -1,14 +1,14 @@
 {
-  "version": "6.1.1",
+  "version": "6.1.2",
   "flags": {
     "experience": true,
     "messaging": false
   },
-  "bundle": "/_expo/static/js/web/index-7c0045078f31694c67084328cc3a29a3.js",
-  "serviceWorker": "a2584ba2edaf1931",
+  "bundle": "/_expo/static/js/web/index-72ee2a0e1f828a8916b6b41ded59a719.js",
+  "serviceWorker": "4fd49c2348a58624",
   "artifacts": {
-    "freebeat-sites-deploy.tar.gz": "07e1b3130d9f6db49be5e260cb819c4927374acd6fc057d4839c56d95d489f70",
-    "freebeat-v2-source.tar.gz": "2ce244d4711231dfbb7c2b264440f086da04f7a698722edae89b363b7791b6a2"
+    "freebeat-sites-deploy.tar.gz": "0e059e4b47d5425c77c7598d147a0b1208f0ae9d3fa509ca903f4f71167e4397",
+    "freebeat-v2-source.tar.gz": "0669dc9bd8d514874644d4a8b61c086023206558ab06f6f99be02314be324934"
   },
   "files": {
     "_expo/static/js/web/CloudCapsulesView-0d0f5b112f237a247f5e431dc7735098.js": "315a729f8f64788734df70a268b283bd44887d30c2eb3b16776fb5740effe6c7",
@@ -22,7 +22,7 @@
     "_expo/static/js/web/V5Library-cd6ebb61ee046a3a0672c9edf7f2fdee.js": "15f53c30287d78bda96c746cab6227d5f4bc6b3acad3dc1e09014d84154c79a2",
     "_expo/static/js/web/__common-8589617f843edf709f89a0c83c946e70.js": "e354147b4519ee2d99b8c0231170ea5d5b431c1a3d50c091e3c1782b002d20bf",
     "_expo/static/js/web/__expo-metro-runtime-1f8f5d3ca6b7f58204d51e14506d73fb.js": "5f167ca0157485a085304787960d456d7ebf00c3830945c8b62a49152bad594d",
-    "_expo/static/js/web/index-7c0045078f31694c67084328cc3a29a3.js": "7cdf04b5163764e30c09893b84404b414a7594e4ab5448e3b6909edd3e8d3906",
+    "_expo/static/js/web/index-72ee2a0e1f828a8916b6b41ded59a719.js": "c1f0320ead3415590c5eca1c0c34e51258b5ce044eb35e840408a64388d2c44f",
     "_expo/static/js/web/qrcode-d535462ac5c33442497ca4bfbae851e3.js": "57e5003843a15837e36d8cf20014d557f3f129594b5a6c7a98b6795616c8bf64",
     "assets/assets/logo.fb4581e32a7a9581ffa9b2a8f63f16f8.png": "ac2d81c096322e2b73b506426eed05ea2c6330568c3c186b2818fba1e6210dae",
     "atualizar.html": "98e3d7f3965e06b8e095308a7bc308f2a4c1669c2aa64036975eeff0821bc665",
@@ -34,8 +34,8 @@
     "freebeat-biblioteca.css": "2da764841438c5daddf72c41ea62b1a52e3d4ba5ecec5e3800c9478b50b2d9a7",
     "freebeat-cosmic.css": "bf296db01ff24da07c8122b76047f5290e140862bb8e9b4760a06639792a20cc",
     "freebeat-descobrir.css": "3cf2f6d5a2b3e6b8815251c5a5b0766024a08e4de2ba198e18f2285c9c5549e9",
-    "freebeat-dimensao.css": "ed72125e961964eff1c87561a828f7a37f637763c9987cc059e901cbfcb83c51",
-    "freebeat-dimensao.js": "29a4b6197bbcb5f208919b4dd1e226fb131e87bf339320e7328b82c7ef87c553",
+    "freebeat-dimensao.css": "fec4b12b3ae2189bd44577a06292e3aef70dee927011742558524d1f0a03256c",
+    "freebeat-dimensao.js": "dc806088ba1b80416c4a701612f99724912bb2c39434ad4578138a382b4c0cbb",
     "freebeat-editorial.css": "1888b3e8f8e641f8d5a36f973f53f506ad5a8ab1aec4ef3fd557209a999bc4b7",
     "freebeat-fenda.css": "26a3c174b6f2f92c95ab0cbb264f5f68fefe89900a6adc9566240f675e32292e",
     "freebeat-fenda.js": "34439c941782464aa9a54f8c2f2638fd47a74f9c6cda6322009c4cebebac48d2",
@@ -51,11 +51,11 @@
     "freebeat-voce.css": "b4eaf72097171c6499b70c4c964c5351ccbe71ff2c50e30cadf5e61d4b462bc9",
     "icon-192.png": "8aaba7761f26c2d8e2599252107bcac7b9e026357585ec24d81678a731a08fb1",
     "icon-512.png": "17273952f77c51e93b1a5a9753e690d43cef0ac0a061c0d4fa7eba33e2199580",
-    "index.html": "a2bc544092e34d23bb5abbf9ca6fbd9e1493d69ab1900e96810887e88782b97e",
+    "index.html": "4c7c887d7fdc58c60504381dfa3cbca1639ddfb53c8f9c5e937f18f88ffafd4a",
     "manifest.webmanifest": "9fe9a70d91d1f610cfb1ee223d662a437dc24398972ee9fb48653303f5e7bc56",
     "metadata.json": "aa5f19cc84d41c0f8c70ececb2bc82e863227ea1e121632aca879eb616056991",
     "playlist-exemplo.json": "4fb25570db32e5fd4e517d222330d2751d7a9aea500f35e1964de8ee9987bd98",
-    "sw.js": "f133fcd2ac78f382c77f2cbb07871ffe543dd5e59ecbd382bfb0de2a3b7edee8"
+    "sw.js": "64d0d5a015a1fcefb799cf5984ee304ec4077715a50c3930f9e2b1da7a46d8f7"
   },
   "serverFiles": {
     "api/archive.js": "94ef976bd6067ca0a38708becbd67f94c53da76c5006da46312b784e70558d7c",

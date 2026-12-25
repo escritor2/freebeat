@@ -1,9 +1,19 @@
-FreeBeat 6.1.1 Dimensão Sonora — auditoria completa, navegação nativa única e overlays
-Sem remendo: removida a barra mobile duplicada injetada por JS e a geometria
-concorrente das camadas CSS antigas. A navegação é uma só, no componente:
-lateral no desktop, horizontal embaixo no celular pelo fluxo da tela.
-Miniplayer posicionado na origem, acima do menu. Aviso PWA compacto no topo
-e some sozinho. Todas as camadas versionadas (?v=6.1.1) e cache por versão.
-Escala única de overlays: modais acima da navegação, startup só por timeout/erro de abertura, menu da Biblioteca abre para cima no fim da lista. Auditado logado (simulado) em Entrar, Início, Descobrir, Biblioteca,
-Comunidade, Você, miniplayer e player, mobile 390x844 e desktop 1500x900:
-menu, miniplayer e conteúdo sem sobreposição e sem scroll horizontal.
+FreeBeat 6.1.2 Dimensão Sonora — correção do app encolhido ao minimizar
+Causa encontrada e reproduzida: a esfera de fios do login ficava órfã no
+body depois de entrar, sem tamanho de CSS; o desenho multiplicava o canvas
+pelo DPR do celular a cada tick e ele crescia sem limite (dezenas de
+milhões de px), expandindo a viewport de layout. O app era renderizado em
+~1/4 da tela no canto superior esquerdo, com o resto branco, ao voltar do
+minimizado. Correção na origem: a esfera do login sai do DOM ao entrar,
+canvas com teto duro de 1024px e esfera nunca maior que a viewport.
+Root preso à viewport dinâmica atual no template de build (position fixed,
+inset 0, 100dvh, fundo sempre escuro) e guarda no App que, ao voltar do
+background, só reafirma a meta viewport se a escala estiver travada e
+dispara resize para o React Native reler o tamanho. Zoom de
+acessibilidade continua livre (sem maximum-scale/user-scalable).
+Auditado logado (simulado, DPR 2) em Entrar, Início, Descobrir, Biblioteca,
+Comunidade e Você, com split 390x420, rotação 844x390, background/pageshow
+e rajada de resize no mobile, e 1500x900 -> 800x600 -> volta no desktop:
+inner, cliente, root e tela iguais em todas as etapas, sem scroll
+horizontal, menu embaixo no celular e lateral no desktop. Cache novo
+freebeat-shell-6-1-2 e camadas ?v=6.1.2.
